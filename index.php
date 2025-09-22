@@ -1,0 +1,1 @@
+laravel-product-catalog/public/index.php
