@@ -3,10 +3,16 @@
         <h2 class="font-semibold text-xl">Muscles</h2>
     </x-slot>
 
-    <div class="">
-        <a href="{{ route('admin.muscles.create') }}" class="bg-blue-600 text-white px-4 py-2 rounded mb-4 inline-block">Add Muscle</a>
+    <div class="py-6 space-y-4">
 
-        <div class="overflow-x-auto">
+        <!-- Add Muscle Button -->
+        <form action="{{ route('admin.muscles.create') }}" method="GET">
+            <button type="submit" class="btn btn-primary">
+                Add Muscle
+            </button>
+        </form>
+
+        <div class="overflow-x-auto bg-base-200 card card-border">
             <table class="table table-zebra w-full">
                 <thead>
                     <tr>
@@ -31,7 +37,7 @@
                                 <form action="{{ route('admin.muscles.destroy', $muscle) }}" method="POST" onsubmit="return confirm('Delete this muscle?');">
                                     @csrf
                                     @method('DELETE')
-                                    <button type="submit" class="btn btn-sm btn-error">
+                                    <button type="submit" class="btn btn-sm btn-outline btn-error">
                                         Delete
                                     </button>
                                 </form>

@@ -41,7 +41,7 @@
                                 <form action="{{ route('admin.exercises.destroy', $exercise) }}" method="POST" onsubmit="return confirm('Delete this exercise?');">
                                     @csrf
                                     @method('DELETE')
-                                    <button type="submit" class="btn btn-sm btn-error">
+                                    <button type="submit" class="btn btn-sm btn-outline btn-error">
                                         Delete
                                     </button>
                                 </form>
